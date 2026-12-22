@@ -11,6 +11,7 @@
 - 最新版与历史版本：<https://github.com/l7feng/sfx-tools-releases/releases>
 - 免安装便携版：下载 `SFX-Tools_v<版本>_Windows.zip`，解压后运行 `SFX Tools.exe`。
 - 应用内更新：在设置或顶栏更新入口检查更新，下载并校验签名后自动替换。
+- 从 `0.21.0` 及更早版本升级：旧版更新地址已迁移，请从本页下载 `v0.21.1` 便携包手动覆盖一次；`0.21.1` 起可正常自动更新。
 - 系统要求：Windows 10 / 11 64 位；WebView2 Runtime（Windows 11 自带）。
 
 ## 功能特性
