@@ -4,7 +4,7 @@
 
 > 本仓库为公开分发仓库，仅包含 Windows 安装包、签名更新清单与用户文档；程序源码为私有。
 
-当前版本：`0.21.4` · 技术栈：Tauri 2 + React 19 + TypeScript + Rust · 数据全部保存在本机 SQLite，无需账号和额外数据库服务。
+当前版本：`0.21.5` · 技术栈：Tauri 2 + React 19 + TypeScript + Rust · 数据全部保存在本机 SQLite，无需账号和额外数据库服务。
 
 ## 下载与安装
 
@@ -53,4 +53,7 @@
 ## 许可与反馈
 
 - 本软件为商业软件，版权归作者所有。未经书面许可，不得复制、修改、反编译、再分发或用于商业转售。第三方组件许可见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+- 应用内打赏 / 联系入口：顶栏「打赏」弹窗（收款码、反馈邮箱、GitHub 主页与微信）。
+- 反馈邮箱：<7feng0366@gmail.com>
+- 作者主页：<https://github.com/l7feng> · 微信：`Li7Feng007`
 - 问题反馈与版本发布：<https://github.com/l7feng/sfx-tools-releases/issues>
